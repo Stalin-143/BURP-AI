@@ -48,3 +48,7 @@ burpaai_results.json
 dist/
 build/
 *.egg-info/
+
+# MkDocs build output
+site/
+.cache/

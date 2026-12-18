@@ -1,0 +1,73 @@
+site_name: BurpAI
+site_description: BurpAI is a Burp Suite extension that sends a selected request and response to an AI model and lists likely vulnerabilities, attack points and test payloads.
+site_url: https://burpai.w4nn4d13.in/
+repo_url: https://github.com/0x5t4l1n/BURP-AI
+repo_name: 0x5t4l1n/BURP-AI
+edit_uri: edit/master/docs/
+docs_dir: docs
+copyright: For authorized security testing only. Apache 2.0, as declared in the project README.
+
+theme:
+  name: material
+  language: en
+  palette:
+    - scheme: default
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+
+plugins:
+  - search
+  # Downloads the Roboto fonts at build time and serves them from this site,
+  # so a reader's browser never contacts Google Fonts.
+  - privacy
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+
+extra:
+  generator: false
+
+nav:
+  - Introduction: index.md
+  - Getting Started:
+      - Installation: installation.md
+      - Using BurpAI: usage.md
+      - Models and Fallback: models.md
+  - How It Works:
+      - Analysis Flow and Limits: how-it-works.md
+  - Privacy & Security:
+      - Data Handling: privacy-security.md
+      - Disclaimer: disclaimer.md
+  - Support:
+      - Troubleshooting: troubleshooting.md
+      - FAQ: faq.md
+  - Project:
+      - Release Notes: release-notes.md
+      - Contributing: contributing.md
